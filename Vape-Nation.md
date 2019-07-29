@@ -7,4 +7,3 @@ I have chosen to do my planning and programming internal on the game, **Vape Nat
 
 I am going to make a wire-frame which will provide a basic idea of the games interface and what each part will do. It will consist of polygons which will be in place of things such as much game panel, characters, obstacles, labels and text boxes which will display score, lives, and time 
 
-```
