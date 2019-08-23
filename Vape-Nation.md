@@ -9,9 +9,12 @@ I am going to make a wire-frame which will provide a basic idea of the game's in
 
 ## Game
 
-I will have 3 characters. One will be my character which I have control of, this will be the Juul pen and I will have control of this character using the 4 arrow keys, left, right, up and down. This character will move around on a timer called tmrJuul this means for every tick of keydown my character will move around on the selected keys axis and will visualise it as being animated. 
-This here is the code for the keydown moving my character
-``  public void moveJuul(string move)
+I will have 3 characters which will have their own distinct classes. 
+The first one will be my character which I have control of, this will be the Juul pen and I will have control of this character using the 4 arrow keys, left, right, up and down. This character will move around on a timer called tmrJuul this means for every tick of key-down my character will move around on the selected keys axis and will visualize it as being animated. 
+
+This first bit of code here is what the character is constantly reading in order to move around the screen whilst keys are down, it is in the juul.cs class tab.
+``  
+public void moveJuul(string move)
         {
             juulRec.Location = new Point(x, y);
 
@@ -73,6 +76,25 @@ This here is the code for the keydown moving my character
                     y += 5;
                     juulRec.Location = new Point(x, y);
                 }
+
+This next part of code is the tmrJuul code which is found in the frmVape tab
+``
+ private void FrmVape_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyData == Keys.Left) { left = true; }
+            if (e.KeyData == Keys.Right) { right = true; }
+            if (e.KeyData == Keys.Up) { up = true; }
+            if (e.KeyData == Keys.Down) { down = true; }
+        }
+
+        private void FrmVape_KeyUp(object sender, KeyEventArgs e)
+        {
+            if (e.KeyData == Keys.Left) { left = false; }
+            if (e.KeyData == Keys.Right) { right = false; }
+            if (e.KeyData == Keys.Up) { up = false; }
+            if (e.KeyData == Keys.Down) { down = false; }
+        }
+
 The other 2 characters will be my obstacles. 1 of them will be a teacher which I have made myself in pixelart.com. This will run on a timer call
 
 
