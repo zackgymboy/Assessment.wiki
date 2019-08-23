@@ -82,6 +82,7 @@ The first one will be my character which I have control of, this will be the Juu
                 }
 
 ``
+
  private void FrmVape_KeyDown(object sender, KeyEventArgs e)
         {
             if (e.KeyData == Keys.Left) { left = true; }
