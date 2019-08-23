@@ -13,7 +13,7 @@ I am going to make a wire-frame which will provide a basic idea of the game's in
 I will have 3 characters which will have their own distinct classes. 
 The first one will be my character which I have control of, this will be the Juul pen and I will have control of this character using the 4 arrow keys, left, right, up and down. This character will move around on a timer called tmrJuul this means for every tick of key-down my character will move around on the selected keys axis and will visualize it as being animated. 
 
-This first bit of code here is what the character is constantly reading in order to move around the screen whilst keys are down, it is in the juul.cs class tab.
+## Character Movement
 ``  
 public void moveJuul(string move)
         {
@@ -78,7 +78,6 @@ public void moveJuul(string move)
                     juulRec.Location = new Point(x, y);
                 }
 
-This next part of code is the tmrJuul code which is found in the frmVape tab
 ``
  private void FrmVape_KeyDown(object sender, KeyEventArgs e)
         {
