@@ -5,7 +5,7 @@ I have chosen to do my planning and programming internal on the game, **Vape Nat
 ## Wire-frame
 
 I am going to make a wire-frame which will provide a basic idea of the game's interface and what each part will do. It will consist of polygons which will be in place of things such as much game panel, characters, obstacles, labels and text boxes which will display the score, lives, and time 
-![game interface wireframe](https://github.com/zackgymboy/Assessment/blob/master/assessment.png1)
+![](https://github.com/zackgymboy/Assessment/blob/master/assessment.png)
 
 ## Game
 
