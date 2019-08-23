@@ -7,5 +7,74 @@ I have chosen to do my planning and programming internal on the game, **Vape Nat
 I am going to make a wire-frame which will provide a basic idea of the game's interface and what each part will do. It will consist of polygons which will be in place of things such as much game panel, characters, obstacles, labels and text boxes which will display the score, lives, and time 
 ![game interface wireframe](https://www.draw.io/#G162RXD3f6Vy_1yKih5vnXggdE0d1I_-s1)
 
+## Game
+
+I will have 3 characters. One will be my character which I have control of, this will be the Juul pen and I will have control of this character using the 4 arrow keys, left, right, up and down. This character will move around on a timer called tmrJuul this means for every tick of keydown my character will move around on the selected keys axis and will visualise it as being animated. 
+This here is the code for the keydown moving my character
+``  public void moveJuul(string move)
+        {
+            juulRec.Location = new Point(x, y);
+
+            if (move == "right")
+            {
+                if (juulRec.Location.X > 540) // is spaceship within 50 of right side
+                {
+
+                    x = 10;
+                    juulRec.Location = new Point(x, y);
+                }
+                else
+                {
+                    x += 5;
+                    juulRec.Location = new Point(x, y);
+                }
+
+            }
+            if (move == "left")
+            {
+                if (juulRec.Location.X < 10) // is spaceship within 10 of left side
+                {
+
+                    x = 10;
+                    juulRec.Location = new Point(x, y);
+                }
+                else
+                {
+                    x -= 5;
+                    juulRec.Location = new Point(x, y);
+                }
+
+            }
+            if (move == "up")
+            {
+                if (juulRec.Location.Y < 10) // is spaceship within 10 of left side
+                {
+
+                    y = 10;
+                    juulRec.Location = new Point(x, y);
+                }
+                else
+                {
+                    y -= 5;
+                    juulRec.Location = new Point(x, y);
+                }
+
+            }
+            if (move == "down")
+            {
+                if (juulRec.Location.Y < 10) // is spaceship within 10 of left side
+                {
+
+                    y = 10;
+                    juulRec.Location = new Point(x, y);
+                }
+                else
+                {
+                    y += 5;
+                    juulRec.Location = new Point(x, y);
+                }
+The other 2 characters will be my obstacles. 1 of them will be a teacher which I have made myself in pixelart.com. This will run on a timer call
+
+
 
 
