@@ -86,7 +86,6 @@ This next part of code is the tmrJuul code which is found in the frmVape tab
             if (e.KeyData == Keys.Up) { up = true; }
             if (e.KeyData == Keys.Down) { down = true; }
         }
-``
         private void FrmVape_KeyUp(object sender, KeyEventArgs e)
         {
             if (e.KeyData == Keys.Left) { left = false; }
