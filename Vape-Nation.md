@@ -15,7 +15,8 @@ The first one will be my character which I have control of, this will be the Juu
 
 ## Character Movement
 ``
-         public void moveJuul(string move)
+       
+  public void moveJuul(string move)
         {
             juulRec.Location = new Point(x, y);
 
