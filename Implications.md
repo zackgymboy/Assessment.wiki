@@ -1,0 +1,3 @@
+##Legal
+
+In order to satisfy the legal implications for my game, I am chosing images and characters which respect copyright laws. In order to do this I have used the advance search function of google chrome and gone in and, under the usage rights dropdown, selected "free to use, share or modify, even commercially". From here I have gotten my juul pod which i have been able to use as my character buff object, as well as my empty Juul character. As well as this in order to ensure all legal actions are being respected I have used ****pixelart.com**** and i have drawn my teacher obstacle myself. 
