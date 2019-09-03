@@ -84,9 +84,8 @@ The first one will be my character which I have control of, this will be the Juu
 
 ##Keydown Event
 This code here is what the game is scanning in order to move the character if there is a key down
-``
 
- private void FrmVape_KeyDown(object sender, KeyEventArgs e)
+``private void FrmVape_KeyDown(object sender, KeyEventArgs e)
         {
             if (e.KeyData == Keys.Left) { left = true; }
             if (e.KeyData == Keys.Right) { right = true; }
