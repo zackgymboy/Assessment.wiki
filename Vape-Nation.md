@@ -14,7 +14,7 @@ I will have 3 characters which will have their own distinct classes.
 The first one will be my character which I have control of, this will be the Juul pen and I will have control of this character using the 4 arrow keys, left, right, up and down. This character will move around on a timer called tmrJuul this means for every tick of key-down my character will move around on the selected keys axis and will visualize it as being animated. 
 
 ## Character Movement
-``
+
        
   public void moveJuul(string move)
         {
@@ -101,5 +101,6 @@ This code here is what the game is scanning in order to move the character if th
 The other 2 characters will be my obstacles. 1 of them will be a teacher which I have made myself in pixelart.com. This will run on a timer call
 
 
+###Implications
 
-
+##Legal
