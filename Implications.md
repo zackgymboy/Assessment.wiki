@@ -1,3 +1,7 @@
-##Legal
+## Legal
 
 In order to satisfy the legal implications for my game, I am chosing images and characters which respect copyright laws. In order to do this I have used the advance search function of google chrome and gone in and, under the usage rights dropdown, selected "free to use, share or modify, even commercially". From here I have gotten my juul pod which i have been able to use as my character buff object, as well as my empty Juul character. As well as this in order to ensure all legal actions are being respected I have used ****pixelart.com**** and i have drawn my teacher obstacle myself. 
+
+## Functionality
+
+In order to satisfy the functionality heuristics my game needs to work how I want it to. I know that my website satisfies this because it, initially displays all of my game instructions, from here once the audience has pressed the accept button they will be take to the game screen. Once the start button has been pressed the timers start and motion and animation of the timer controlled characters being, as well as this is a control key (arrow keys) have been pressed down the players character will begin to move. There are no glitches and errors in my game now due to the extensive testing which my game has been put through, and therefore all links are working correctly and how i want them to. Currently this game will only work on and computer which has Visual studio installed on.
